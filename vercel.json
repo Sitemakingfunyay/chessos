@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "studio": {
+      "root": "studio",
+      "framework": "sveltekit-1"
+    },
+    "src-tauri": {
+      "root": "studio/src-tauri",
+      "runtime": "rust"
+    }
+  },
+  "rewrites": []
+}
